@@ -14,9 +14,8 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Golos+Text:wght@400;500;600&display=swap">
+  <link rel="preload" href="/vendor/golos/Golos-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/vendor/unbounded/Unbounded-Bold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -44,9 +43,15 @@
       </a>
     </nav>
     <main class="main" id="main" tabindex="-1"></main>
+    <section id="boot-tip" class="main" role="status">
+      <h1 class="h1">Загружаем Хвостик</h1>
+      <p>Если журнал не открылся, проверьте связь и попробуйте ещё раз. Для первого запуска нужен интернет. Ваши записи останутся на этом устройстве.</p>
+      <a href="/" class="btn-dark">Повторить загрузку</a>
+    </section>
   </div>
   <div id="sheet"></div>
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <input type="file" id="inspect-file" accept="application/json,.json" hidden>
   <input type="file" id="import-file" accept="application/json,.json" hidden>
   <input type="file" id="photo-file" accept="image/*" hidden>
   <input type="file" id="doc-file" accept="image/*" hidden>

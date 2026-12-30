@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Хвостик · Проверка переноса</title>
+<style>
+@font-face{font-family:Golos;src:url(data:font/ttf;base64,%%FONT%%)}
+*{box-sizing:border-box}body{margin:0;background:#f3f2ec;color:#162a20;font:16px/1.45 Golos,system-ui,sans-serif}
+main{width:min(1020px,100%);margin:auto;padding:32px 28px}
+header,.row,.device-switch,.mini{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.brand{font-size:23px;font-weight:700;display:flex;gap:12px;align-items:center}.brand img{width:38px;height:38px}
+h1,h2,p{margin:0}h1{font-size:clamp(29px,4vw,47px);letter-spacing:-.04em;line-height:1.04;margin:32px 0 12px;color:#11281e;max-width:740px}
+h2{font-size:20px;letter-spacing:-.02em}h3{margin:0;font-size:28px;line-height:1.12}
+button,select{font:inherit;color:inherit;padding:10px 15px;border-radius:20px;min-height:44px;background:white;border:1px solid #bec9bc;cursor:pointer;max-width:100%}
+button[disabled],select[disabled]{opacity:.56;cursor:default}
+button:not(:disabled):hover{border-color:#1f3d2f}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #6f6329;outline-offset:3px}
+small,.small{font-size:14px;color:#47574e}.lead{max-width:720px}
+.container{display:grid;grid-template-columns:minmax(0,375px) minmax(0,1fr);gap:38px;align-items:start;margin-top:30px}
+.preview{display:grid;gap:18px;position:sticky;top:16px;min-width:0;align-content:start}
+.device-switch{background:#e2e3db;border-radius:22px;padding:4px;gap:4px}
+.device-switch button{flex:1;background:transparent;border:0;padding:8px;font-size:15px}
+.device-switch [aria-pressed=true]{background:white;font-weight:600;box-shadow:0 2px 6px #0000000c}
+#screen{background:#1f3d2f;border-radius:30px;padding:22px;display:grid;gap:20px;color:#fff;overflow-wrap:anywhere}
+#screen .small{color:#d8e6db}.widget{text-align:left;display:grid;gap:12px;padding:18px;background:#d7f25c;color:#14251e;border:0;min-height:150px;align-content:space-between}
+.widget .mini{font-size:13px;font-weight:bold}.widget b{font-size:24px;line-height:1.07}.widget small{color:#344220}
+#screen .widget:not(:disabled):hover{background:#e3fa88}
+.photo{height:94px;width:94px;object-fit:cover;border-radius:24px}
+#counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;font-size:13px}
+#counts b{display:block;font-size:26px;font-variant-numeric:tabular-nums}
+#result{font-size:16px;background:#fff;border-radius:18px;padding:16px;overflow-wrap:anywhere}
+section{display:grid;gap:14px;border-bottom:1px solid #c8d0c6;padding:22px 0}section:first-child{padding-top:2px}
+.primary{background:#1f3d2f;color:white;border:0}label{display:flex;align-items:center;gap:10px;overflow-wrap:anywhere}
+input[type=checkbox]{width:22px;height:22px;flex-shrink:0;accent-color:#1f3d2f}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:start}
+footer{padding-top:25px}#open-pet{font-size:19px;color:#d7f25c}
+@media(max-width:740px){main{padding:18px 16px}.container{grid-template-columns:minmax(0,1fr);gap:24px}.preview{position:static}#screen{gap:14px;padding:18px}.widget{min-height:120px}.brand{font-size:20px}.container{margin-top:22px}h1{margin-top:22px}}
+</style></head>
+<body><main>
+<header><div class="brand"><img alt="" src="data:image/svg+xml;base64,%%LOGO%%">Хвостик</div><button id="restart">Начать заново</button></header>
+<h1>Один журнал на двух устройствах</h1>
+<p class="lead">Локальная проба на вымышленных данных. Перенос, доступ, виджет и сигналы имитируются в этой вкладке. Сеть и уведомления телефона не используются.</p>
+<div class="container">
+<div class="preview">
+<div class="device-switch" role="group" aria-label="Режим"><button data-to="web">Сайт</button><button data-to="ios">iPhone</button><button data-to="android">Android</button></div>
+<div id="screen">
+<div class="mini"><strong id="screen-name"></strong><span id="connect" class="small"></span></div>
+<button id="widget" class="widget"></button>
+<div id="open-pet"></div>
+<div id="counts"></div>
+<div class="row"><img alt="Пример фотографии питомца" class="photo" id="photo" src="data:image/jpeg;base64,%%PHOTO%%" hidden><div id="state" class="small"></div></div>
+</div>
+<p id="result" role="status">Начните с сайта. Отключите связь, измените одну запись и выберите iPhone для пробного переноса.</p>
+</div>
+<div>
+<section><h2>Подключение и обмен</h2>
+<p class="small">Во время имитации телефон и сайт используют одни коды изменений. При повторном запросе остаются те же 20 записей.</p>
+<label><input id="online" type="checkbox"> Есть связь</label>
+<div class="controls"><button id="install" class="primary">Открыть журнал</button><button id="edit">Исправить запись</button><button id="picture">Пример фото</button></div>
+<div class="controls"><button id="sync">Синхронизировать</button><button id="lost">Прервать после записи</button><button id="reload">Перезапуск</button></div>
+</section>
+<section><h2>Ближайшее дело</h2>
+<select id="pet" aria-label="Выбор питомца"><option value="">Вся семья</option><option value="one">Тоша · собака</option><option value="two">Тоша · кот</option></select>
+<label><input id="details" type="checkbox"> Показывать подробности после входа</label>
+<p class="small">Нажмите на зелёную карточку для проверки доступа. С неё нельзя отметить выполнение. В приложении нужен действующий доступ к журналу.</p>
+<div class="controls"><button id="day">Сменить день</button><button id="revoke">Отозвать доступ</button></div></section>
+<section><h2>Кто напомнит</h2>
+<label><input id="permission" type="checkbox"> Разрешение на сигналы в пробе</label>
+<select id="sender" aria-label="Отправитель"><option value="server">Сервер</option><option value="local">Только телефон</option></select>
+<div class="controls"><button id="fire" class="primary">Проверить показ</button><button id="change-time">Сдвинуть время</button><button id="stop-course">Завершить курс</button></div>
+<p class="small">После изменения в семье без связи местный сигнал ещё может сработать по старому времени. Верните связь и запустите обмен, чтобы обновить его.</p>
+</section>
+</div></div>
+<footer class="small">Это отдельный учебный журнал. Закрытие страницы сбрасывает пробу. Фото примера из проекта — rawpixel, CC0.</footer>
+</main><script>%%BUNDLE%%</script></body></html>

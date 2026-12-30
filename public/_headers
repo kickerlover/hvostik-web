@@ -1,0 +1,14 @@
+/helper.html
+  Cache-Control: private, no-store
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+  X-Robots-Tag: noindex
+
+/helper
+  Cache-Control: private, no-store
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+  X-Robots-Tag: noindex
+
+/helper.js
+  Cache-Control: no-store

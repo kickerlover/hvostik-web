@@ -1,0 +1,49 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {};
+  objectVersion = 56;
+  objects = {
+    DDDDDDDDDDDDDDDDDDDDDDDA = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared.swift; sourceTree = "<group>"; };
+    DDDDDDDDDDDDDDDDDDDDDDDB = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trial.swift; sourceTree = "<group>"; };
+    DDDDDDDDDDDDDDDDDDDDDDDC = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hvostik.swift; sourceTree = "<group>"; };
+    DDDDDDDDDDDDDDDDDDDDDDDD = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextWidget.swift; sourceTree = "<group>"; };
+    DDDDDDDDDDDDDDDDDDDDDDDE = { isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "../../public/demo/rex.jpg"; sourceTree = "<group>"; };
+    DDDDDDDDDDDDDDDDDDDDDDDF = { isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Trial.entitlements; sourceTree = "<group>"; };
+    DDDDDDDDDDDDDDDDDDDDDD10 = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = App.plist; sourceTree = "<group>"; };
+    DDDDDDDDDDDDDDDDDDDDDD11 = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Widget.plist; sourceTree = "<group>"; };
+    DDDDDDDDDDDDDDDDDDDDDD12 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hvostik.app; sourceTree = BUILT_PRODUCTS_DIR; };
+    DDDDDDDDDDDDDDDDDDDDDD13 = { isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NextWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+    DDDDDDDDDDDDDDDDDDDDDD14 = { isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDDDA; };
+    DDDDDDDDDDDDDDDDDDDDDD15 = { isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDDDB; };
+    DDDDDDDDDDDDDDDDDDDDDD16 = { isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDDDC; };
+    DDDDDDDDDDDDDDDDDDDDDD17 = { isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDDDA; };
+    DDDDDDDDDDDDDDDDDDDDDD18 = { isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDDDD; };
+    DDDDDDDDDDDDDDDDDDDDDD19 = { isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDDDE; };
+    DDDDDDDDDDDDDDDDDDDDDD1A = { isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD13; settings = { ATTRIBUTES = (RemoveHeadersOnCopy); }; };
+    DDDDDDDDDDDDDDDDDDDDDD1E = { isa = PBXGroup; children = (DDDDDDDDDDDDDDDDDDDDDDDA, DDDDDDDDDDDDDDDDDDDDDDDB, DDDDDDDDDDDDDDDDDDDDDDDC, DDDDDDDDDDDDDDDDDDDDDDDD, DDDDDDDDDDDDDDDDDDDDDDDE, DDDDDDDDDDDDDDDDDDDDDDDF, DDDDDDDDDDDDDDDDDDDDDD10, DDDDDDDDDDDDDDDDDDDDDD11, DDDDDDDDDDDDDDDDDDDDDD1F); sourceTree = "<group>"; };
+    DDDDDDDDDDDDDDDDDDDDDD1F = { isa = PBXGroup; children = (DDDDDDDDDDDDDDDDDDDDDD12, DDDDDDDDDDDDDDDDDDDDDD13); name = Products; sourceTree = "<group>"; };
+    DDDDDDDDDDDDDDDDDDDDDD28 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (DDDDDDDDDDDDDDDDDDDDDD14, DDDDDDDDDDDDDDDDDDDDDD15, DDDDDDDDDDDDDDDDDDDDDD16); };
+    DDDDDDDDDDDDDDDDDDDDDD29 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (DDDDDDDDDDDDDDDDDDDDDD19); };
+    DDDDDDDDDDDDDDDDDDDDDD2A = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (); };
+    DDDDDDDDDDDDDDDDDDDDDD2B = { isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; dstPath = ""; dstSubfolderSpec = 13; files = (DDDDDDDDDDDDDDDDDDDDDD1A); name = "Embed App Extensions"; };
+    DDDDDDDDDDDDDDDDDDDDDD32 = { isa = PBXNativeTarget; buildConfigurationList = DDDDDDDDDDDDDDDDDDDDDD3C; buildPhases = (DDDDDDDDDDDDDDDDDDDDDD28, DDDDDDDDDDDDDDDDDDDDDD2A, DDDDDDDDDDDDDDDDDDDDDD29, DDDDDDDDDDDDDDDDDDDDDD2B); buildRules = (); dependencies = (DDDDDDDDDDDDDDDDDDDDDD34); name = Hvostik; productName = Hvostik; productReference = DDDDDDDDDDDDDDDDDDDDDD12; productType = "com.apple.product-type.application"; };
+    DDDDDDDDDDDDDDDDDDDDDD2C = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (DDDDDDDDDDDDDDDDDDDDDD17, DDDDDDDDDDDDDDDDDDDDDD18); };
+    DDDDDDDDDDDDDDDDDDDDDD2D = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (); };
+    DDDDDDDDDDDDDDDDDDDDDD2E = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (); };
+    DDDDDDDDDDDDDDDDDDDDDD33 = { isa = PBXNativeTarget; buildConfigurationList = DDDDDDDDDDDDDDDDDDDDDD3D; buildPhases = (DDDDDDDDDDDDDDDDDDDDDD2C, DDDDDDDDDDDDDDDDDDDDDD2E, DDDDDDDDDDDDDDDDDDDDDD2D); buildRules = (); dependencies = (); name = NextWidget; productName = NextWidget; productReference = DDDDDDDDDDDDDDDDDDDDDD13; productType = "com.apple.product-type.app-extension"; };
+    DDDDDDDDDDDDDDDDDDDDDD34 = { isa = PBXTargetDependency; target = DDDDDDDDDDDDDDDDDDDDDD33; targetProxy = DDDDDDDDDDDDDDDDDDDDDD35; };
+    DDDDDDDDDDDDDDDDDDDDDD35 = { isa = PBXContainerItemProxy; containerPortal = DDDDDDDDDDDDDDDDDDDDDDD1; proxyType = 1; remoteGlobalIDString = DDDDDDDDDDDDDDDDDDDDDD33; remoteInfo = NextWidget; };
+    DDDDDDDDDDDDDDDDDDDDDD3C = { isa = XCConfigurationList; buildConfigurations = (DDDDDDDDDDDDDDDDDDDDDD46, DDDDDDDDDDDDDDDDDDDDDD47); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    DDDDDDDDDDDDDDDDDDDDDD46 = { isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_ENTITLEMENTS = Trial.entitlements; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = App.plist; PRODUCT_BUNDLE_IDENTIFIER = local.hvostik.trial; PRODUCT_NAME = "$(TARGET_NAME)"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; }; name = Debug; };
+    DDDDDDDDDDDDDDDDDDDDDD47 = { isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_ENTITLEMENTS = Trial.entitlements; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = App.plist; PRODUCT_BUNDLE_IDENTIFIER = local.hvostik.trial; PRODUCT_NAME = "$(TARGET_NAME)"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; }; name = Release; };
+    DDDDDDDDDDDDDDDDDDDDDD3D = { isa = XCConfigurationList; buildConfigurations = (DDDDDDDDDDDDDDDDDDDDDD48, DDDDDDDDDDDDDDDDDDDDDD49); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    DDDDDDDDDDDDDDDDDDDDDD48 = { isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_ENTITLEMENTS = Trial.entitlements; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Widget.plist; PRODUCT_BUNDLE_IDENTIFIER = local.hvostik.trial.NextWidget; PRODUCT_NAME = "$(TARGET_NAME)"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"; APPLICATION_EXTENSION_API_ONLY = YES; SKIP_INSTALL = YES; }; name = Debug; };
+    DDDDDDDDDDDDDDDDDDDDDD49 = { isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_ENTITLEMENTS = Trial.entitlements; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Widget.plist; PRODUCT_BUNDLE_IDENTIFIER = local.hvostik.trial.NextWidget; PRODUCT_NAME = "$(TARGET_NAME)"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"; APPLICATION_EXTENSION_API_ONLY = YES; SKIP_INSTALL = YES; }; name = Release; };
+    DDDDDDDDDDDDDDDDDDDDDD3E = { isa = XCConfigurationList; buildConfigurations = (DDDDDDDDDDDDDDDDDDDDDD4A, DDDDDDDDDDDDDDDDDDDDDD4B); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    DDDDDDDDDDDDDDDDDDDDDD4A = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; TARGETED_DEVICE_FAMILY = 1; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; CLANG_ENABLE_MODULES = YES; ENABLE_TESTABILITY = YES; ONLY_ACTIVE_ARCH = YES; }; name = Debug; };
+    DDDDDDDDDDDDDDDDDDDDDD4B = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; TARGETED_DEVICE_FAMILY = 1; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-O"; CLANG_ENABLE_MODULES = YES; ENABLE_TESTABILITY = NO; ONLY_ACTIVE_ARCH = NO; }; name = Release; };
+    DDDDDDDDDDDDDDDDDDDDDDD1 = { isa = PBXProject; attributes = { BuildIndependentTargetsInParallel = YES; }; buildConfigurationList = DDDDDDDDDDDDDDDDDDDDDD3E; compatibilityVersion = "Xcode 14.0"; developmentRegion = ru; hasScannedForEncodings = 0; knownRegions = (ru, Base); mainGroup = DDDDDDDDDDDDDDDDDDDDDD1E; productRefGroup = DDDDDDDDDDDDDDDDDDDDDD1F; projectDirPath = ""; projectRoot = ""; targets = (DDDDDDDDDDDDDDDDDDDDDD32, DDDDDDDDDDDDDDDDDDDDDD33); };
+  };
+  rootObject = DDDDDDDDDDDDDDDDDDDDDDD1;
+}

@@ -12,9 +12,9 @@ run_worker_first = ["/api/*"]
 [[d1_databases]]
 binding = "DB"
 database_name = "hvostik"
-database_id = "808e82f4-600d-47db-9b3b-e3ff02f7ff3e"
+# Для своей D1 задайте database_id локально. Рабочая привязка в репозиторий не входит.
 migrations_dir = "migrations"
 
-# Раз в час: рассылка напоминаний (src/worker.js → scheduled). Ключ подписи — секрет VAPID_PRIVATE_JWK.
-[triggers]
-crons = ["0 * * * *"]
+# Расписание задаётся отдельно. Проверка приёмов по времени требует дополнительного согласования.
+# [triggers]
+# crons = ["* * * * *"]

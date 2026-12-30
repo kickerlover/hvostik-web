@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Хвостик · проба</string>
+    <string name="neutral">Откройте Хвостик</string>
+    <string name="description">Ближайшее дело из вымышленного журнала</string>
+</resources>
